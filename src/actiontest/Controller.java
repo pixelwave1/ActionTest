@@ -16,7 +16,7 @@ import javax.swing.JButton;
 public class Controller implements ActionListener {
 
     private View myView;
-
+    //Konstruktor der Klasse Controller  
     public Controller(View myView) {
         this.myView = myView;
         this.myView.getMyButton().addActionListener(this);
